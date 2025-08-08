@@ -8,6 +8,33 @@ View 3D model online: https://autode.sk/46P2lH9
 ![Cable-Gland-Milvent-MG8B-04B-M8x1_25-side.jpeg](Cable-Gland-Milvent-MG8B-04B-M8x1_25-side.jpeg)
 ![Cable-Gland-Milvent-MG8B-04B-M8x1_25-photo.jpeg](Cable-Gland-Milvent-MG8B-04B-M8x1_25-photo.jpeg)
 
+
+### Specs of Milvent MG8B-04B M8x1.25
+(according to milvent)
+
+- Clampable cable outer diameter range: 2.5 to 4.5 mm
+- Enclosre side thread outer diameter 8 mm and length 7.5 mm
+- Rating: IP68
+- Material: PA66 Polyamid Nylon
+- Temperature range: -40 to 120° C
+- Vent Airflow: >20 cc/min @7kpa
+
+
+### Wrench sizes
+- Nut 13 mm
+- Middle 12 mm
+- Cap 13 mm
+
+### Measurements
+- Nut height 5 mm
+- Middle height 29 mm
+- Middle hole inner diameter 5 mm
+- Cap height 11.7 mm
+
+
+# Experimental STL viewer in GitHub Reamde
+As the time of writing this (9th of August 2025) the viewer below is kind of broken. Lets see.
+
 ```stl
 solid Mesh
   facet normal -0.866025 0.500000 -0.000000
@@ -55676,25 +55703,3 @@ solid Mesh
   endfacet
 endsolid Mesh
 ```
-
-### Specs of Milvent MG8B-04B M8x1.25
-(according to milvent)
-
-- Clampable cable outer diameter range: 2.5 to 4.5 mm
-- Enclosre side thread outer diameter 8 mm and length 7.5 mm
-- Rating: IP68
-- Material: PA66 Polyamid Nylon
-- Temperature range: -40 to 120° C
-- Vent Airflow: >20 cc/min @7kpa
-
-
-### Wrench sizes
-- Nut 13 mm
-- Middle 12 mm
-- Cap 13 mm
-
-### Measurements
-- Nut height 5 mm
-- Middle height 29 mm
-- Middle hole inner diameter 5 mm
-- Cap height 11.7 mm
